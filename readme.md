@@ -112,7 +112,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
 
-This project is open source and available under the MIT License.
+## 📄 License
+
+This project is licensed under the [MIT License](./LICENSE) - see the LICENSE file for details.
+
+© 2026 Muhammad Aslam
 
 ## 👨‍💻 Author
 
